@@ -4,28 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#1467b5">
-  <meta name="description" content="تحدي الأبطال - مغامرة قراءة جماعية للأطفال">
+  <meta name="description" content="تحدي الأبطال - مغامرة قراءة جماعية للأطفال من 6 إلى 10 سنوات">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="تحدي الأبطال">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/play.css">
   <title>تحدي الأبطال</title>
 </head>
 <body>
-  <div class="app-shell">
-    <header class="topbar">
-      <button class="icon-btn" id="homeBtn" aria-label="الرئيسية">⌂</button>
-      <div class="brand-mini">🏆 تحدي الأبطال</div>
-      <button class="icon-btn" id="soundBtn" aria-label="الصوت">🔊</button>
-    </header>
-    <main id="app" aria-live="polite"></main>
-    <nav class="bottom-nav" aria-label="التنقل الرئيسي">
-      <button data-page="home" class="nav-item active">🏠<span>الرئيسية</span></button>
-      <button data-page="games" class="nav-item">🎮<span>الألعاب</span></button>
-      <button data-page="maps" class="nav-item">🗺️<span>الخرائط</span></button>
-      <button data-page="rewards" class="nav-item">🏅<span>جوائزي</span></button>
-    </nav>
-  </div>
-  <div id="toast" class="toast" role="status"></div>
+  <div id="backdrop" aria-hidden="true"></div>
+  <main id="app"></main>
+  <nav class="bottom-nav" aria-label="التنقل الرئيسي" hidden></nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript>يحتاج تطبيق «تحدي الأبطال» إلى تفعيل JavaScript.</noscript>
   <script type="module" src="app.js"></script>
 </body>
 </html>

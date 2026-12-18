@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "name": "tahadi-alabtal",
+  "scripts": {
+    "build": "node tools/build-sw.mjs",
+    "test": "node tools/build-sw.mjs && node tests/logic.mjs",
+    "test:browser": "node tests/e2e.cjs"
+  },
+  "type": "module"
+}
